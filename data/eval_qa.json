@@ -1,0 +1,30 @@
+{
+  "answerable": [
+    {"question": "What does the learning rate control in gradient descent?", "source": "optimization.md", "evidence": "controls the step size"},
+    {"question": "Why does Adam use a bias correction term?", "source": "optimization.md", "evidence": "start at zero"},
+    {"question": "What does momentum do for the updates?", "source": "optimization.md", "evidence": "smooths the updates"},
+    {"question": "Why are dot products scaled by the square root of the key dimension?", "source": "transformers.md", "evidence": "saturating the softmax"},
+    {"question": "Why are positional encodings needed in a Transformer?", "source": "transformers.md", "evidence": "no notion of order"},
+    {"question": "What is the main cost of attention with long sequences?", "source": "transformers.md", "evidence": "quadratically with sequence length"},
+    {"question": "Which models are trained with masked language modeling?", "source": "transformers.md", "evidence": "masked language modeling"},
+    {"question": "What is the warning sign of overfitting?", "source": "regularization.md", "evidence": "large gap between training accuracy"},
+    {"question": "What is another name for L2 regularization?", "source": "regularization.md", "evidence": "weight decay"},
+    {"question": "Which regularization gives sparse models with zero weights?", "source": "regularization.md", "evidence": "sparse models"},
+    {"question": "When does early stopping halt training?", "source": "regularization.md", "evidence": "validation loss stops improving"},
+    {"question": "Why is accuracy misleading on imbalanced data?", "source": "metrics.md", "evidence": "always predicts the majority class"},
+    {"question": "What is the F1 score?", "source": "metrics.md", "evidence": "harmonic mean"},
+    {"question": "What does the Brier score measure?", "source": "metrics.md", "evidence": "mean squared error of the probabilities"},
+    {"question": "When is the precision-recall curve more informative than ROC?", "source": "metrics.md", "evidence": "highly imbalanced"},
+    {"question": "How does reciprocal rank fusion merge ranked lists?", "source": "rag.md", "evidence": "summing one over the rank"},
+    {"question": "Why does RAG reduce hallucination?", "source": "rag.md", "evidence": "answer from evidence"},
+    {"question": "What is BM25 good at retrieving?", "source": "rag.md", "evidence": "exact keywords"},
+    {"question": "What happens if chunks are too large?", "source": "rag.md", "evidence": "dilute the relevant passage"}
+  ],
+  "unanswerable": [
+    "Who won the football world cup in 2018?",
+    "What is the capital city of Australia?",
+    "How do I bake sourdough bread?",
+    "What is the boiling point of mercury?",
+    "Who painted the Mona Lisa?"
+  ]
+}

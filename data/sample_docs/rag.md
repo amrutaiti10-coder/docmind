@@ -1,0 +1,5 @@
+# Retrieval-Augmented Generation
+
+Retrieval-augmented generation, or RAG, grounds a language model in external documents. Documents are split into chunks, converted to representations, and stored in an index. At question time the system retrieves the most relevant chunks and places them in the prompt so the model can answer from evidence instead of relying only on its parameters. This reduces hallucination and lets the knowledge be updated without retraining the model.
+
+Lexical retrieval such as BM25 scores documents by term frequency and inverse document frequency, and it is strong for exact keywords and rare names. Dense retrieval compares embedding vectors and captures meaning even when the wording differs. Hybrid search combines both, often using reciprocal rank fusion, which merges ranked lists by summing one over the rank plus a constant. Chunk size matters: chunks that are too small lose context, while chunks that are too large dilute the relevant passage. Good systems cite their sources and abstain when the retrieved evidence does not support an answer.

@@ -1,0 +1,5 @@
+# Transformers and Attention
+
+The Transformer architecture replaced recurrence with self-attention, allowing every token in a sequence to attend to every other token in parallel. Attention computes a weighted sum of value vectors, where the weights come from the softmax of scaled dot products between query and key vectors. The scaling factor is the square root of the key dimension, which keeps the dot products from growing too large and saturating the softmax.
+
+Multi-head attention runs several attention operations in parallel so the model can focus on different relationships at once. Because attention itself has no notion of order, positional encodings are added to the token embeddings. Encoder-only models such as BERT are trained with masked language modeling and excel at classification, while decoder-only models such as GPT are trained to predict the next token and excel at text generation. The main cost of attention is that its memory and compute grow quadratically with sequence length.
