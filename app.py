@@ -33,7 +33,16 @@ st.sidebar.success(f"{len(dm.chunks)} chunks indexed")
 
 question = st.text_input("Ask a question", placeholder="Why does Adam use a bias correction term?")
 if question:
-    ans = dm.ask(question, k=k, method=method, mode=mode)
+        try:
+        ans = dm.ask(question, k=k, method=method, mode=mode)
+    except ImportError:
+        st.error("LLM mode needs the `anthropic` package. Install it with `pip install anthropic`, or choose **extractive** mode.")
+        st.stop()
+    except Exception:
+        if mode == "llm":
+            st.error("LLM mode could not run. Check that ANTHROPIC_API_KEY is set and has credit, or choose **extractive** mode.")
+            st.stop()
+        raise
     (st.success if ans.confident else st.warning)(ans.text)
     st.caption(f"mode: {ans.mode}")
     with st.expander("Retrieved passages", expanded=True):
