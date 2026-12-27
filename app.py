@@ -33,7 +33,7 @@ st.sidebar.success(f"{len(dm.chunks)} chunks indexed")
 
 question = st.text_input("Ask a question", placeholder="Why does Adam use a bias correction term?")
 if question:
-        try:
+    try:
         ans = dm.ask(question, k=k, method=method, mode=mode)
     except ImportError:
         st.error("LLM mode needs the `anthropic` package. Install it with `pip install anthropic`, or choose **extractive** mode.")
