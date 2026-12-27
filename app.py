@@ -48,4 +48,4 @@ if question:
     with st.expander("Retrieved passages", expanded=True):
         for hit, src in zip(dm.search(question, k, method), ans.sources):
             st.markdown(f"**[{src['n']}] {hit['source']}** · score {hit['score']:.4f}")
-            st.write(hit["text"])
+            st.write(hit["text"].lstrip("#").strip())
